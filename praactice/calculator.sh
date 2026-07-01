@@ -1,3 +1,5 @@
 #! /bin/bash
 
-this is my new file for commiting
+this is my new file for commitin
+
+another update on this file 
